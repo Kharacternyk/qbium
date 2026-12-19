@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Local keyboard browser",
+  "name": "Qbium",
   "version": "0.1.0",
-  "description": "Local qutebrowser-style navigation.",
+  "description": "Qutebrowser-like navigation.",
   "permissions": [
     "clipboardWrite",
     "history"
